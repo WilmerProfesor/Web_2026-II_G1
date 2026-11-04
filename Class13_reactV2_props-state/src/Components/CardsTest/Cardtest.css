@@ -1,0 +1,17 @@
+#cardTest{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    border: solid 1px #ccc;
+    color: #333;
+    h2{
+        margin-top: 0;
+        color: #444;
+    }
+    width: 300px;
+    height: 200px;
+}
