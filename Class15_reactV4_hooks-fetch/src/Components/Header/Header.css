@@ -1,0 +1,12 @@
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: orange;
+    padding: 15px;
+    img{
+        width: 200px;
+        margin-bottom: 15px;
+    }
+}

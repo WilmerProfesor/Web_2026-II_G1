@@ -1,0 +1,26 @@
+#cardContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+    border: solid 1px gainsboro;
+    background-color: orange;
+    &:hover{
+        background-color: rgb(242, 198, 118);
+    }    
+    img{
+        max-width: 150px;
+        max-height: 150px;
+        border-radius: 8px;
+    }
+}
+
+#subtitle{
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(54, 22, 22)
+}
