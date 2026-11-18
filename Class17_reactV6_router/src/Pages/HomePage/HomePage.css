@@ -1,0 +1,15 @@
+main{
+    width: 100%;
+    min-height: 300px;
+    background-color: red;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    #link{
+        text-decoration: none;
+        color: black;
+    }
+}
