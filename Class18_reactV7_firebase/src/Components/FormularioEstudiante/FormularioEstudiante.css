@@ -1,0 +1,121 @@
+.contenedor-principal {
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tarjeta-formulario,
+.tarjeta-tabla {
+  padding: 2rem;
+  border-radius: 16px !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06) !important;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.tarjeta-formulario:hover,
+.tarjeta-tabla:hover {
+  box-shadow: 0 8px 25px -4px rgba(15, 23, 42, 0.09) !important;
+}
+
+.encabezado-seccion {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icono-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: rgba(25, 118, 210, 0.08);
+}
+
+.titulo-principal {
+  font-weight: 700 !important;
+  color: #1e293b;
+  letter-spacing: -0.02em;
+}
+
+.contenedor-botones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.boton-accion {
+  border-radius: 10px !important;
+  padding: 0.6rem 1.4rem !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+.barra-superior-tabla {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.titulo-tabla {
+  font-weight: 600 !important;
+  color: #1e293b;
+}
+
+.campo-busqueda {
+  min-width: 260px;
+}
+
+.campo-busqueda .MuiOutlinedInput-root {
+  border-radius: 10px;
+  background-color: #f8fafc;
+}
+
+.contenedor-scroll-tabla {
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+  overflow-x: auto;
+}
+
+.cabecera-tabla {
+  background-color: #f8fafc;
+}
+
+.cabecera-tabla .MuiTableCell-head {
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.fila-estudiante {
+  transition: background-color 0.15s ease;
+}
+
+/* Responsividad para pantallas pequeñas */
+@media (max-width: 600px) {
+  .tarjeta-formulario,
+  .tarjeta-tabla {
+    padding: 1.25rem;
+  }
+
+  .contenedor-botones {
+    flex-direction: column-reverse;
+  }
+
+  .boton-accion,
+  .campo-busqueda {
+    width: 100%;
+  }
+}
